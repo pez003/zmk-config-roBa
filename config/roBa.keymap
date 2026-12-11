@@ -145,7 +145,7 @@
         LEFT_HAND_TO_LAYER_0_SUB {
             bindings = <&to 0>;
             key-positions = <8 9>;
-            layers = <6>;
+            layers = <6 14>;
         };
 
         henkan_Secret {
