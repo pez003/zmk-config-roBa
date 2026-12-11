@@ -155,12 +155,17 @@
 
         bluetooth-setting {
             bindings = <&mo 5>;
-            key-positions = <0 1 2>;
+            key-positions = <0 1 2 3 4>;
         };
 
         reset-button {
             bindings = <&sys_reset>;
             key-positions = <3 4 5 6>;
+        };
+
+        game-mode {
+            bindings = <&to 14>;
+            key-positions = <0 1 2>;
         };
     };
 
@@ -483,10 +488,10 @@
 
         LEFT_HAND {
             bindings = <
-&kp ESC        &none              &kp M     &none              &kp LC(W)                               &none  &none  &none  &none  &none
-&mo 12         &lt 11 LEFT_ARROW  &lt 10 J  &lt 9 RIGHT_ARROW  &lt 8 LC(LS(TAB))  &mkp MB1      &none  &none  &none  &none  &none  &none
-&none          &kp S              &kp R     &kp D              &kp LC(TAB)        &mkp MB1      &none  &none  &none  &none  &none  &none
-&kinkyu_taihi  &none              &none     &none              &kp SPACE          &none         &none  &none                       &kinkyu_taihi
+&kp ESC        &none              &kp M     &none              &kp LC(W)                                 &none  &none  &none  &none  &none
+&mo 12         &lt 11 LEFT_ARROW  &lt 10 J  &lt 9 RIGHT_ARROW  &lt (8) LC(LS(TAB))  &mkp MB1      &none  &none  &none  &none  &none  &none
+&none          &kp S              &kp R     &kp D              &kp LC(TAB)          &mkp MB1      &none  &none  &none  &none  &none  &none
+&kinkyu_taihi  &none              &none     &none              &kp SPACE            &none         &none  &none                       &kinkyu_taihi
             >;
 
             // 何も押してない時：カーソルを左右に移動（長押し中は上のレイヤーが優先される）
@@ -570,6 +575,15 @@
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &mkp LCLK  &mkp RCLK  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans     &trans     &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                                &trans
+            >;
+        };
+
+        game-mode {
+            bindings = <
+&kp TAB    &kp Q   &kp W   &kp E   &kp R                          &kp N1     &kp N2  &kp N3  &kp N4  &kp N5
+&kp CAPS   &kp A   &kp S   &kp D   &kp F      &trans      &trans  &trans     &trans  &trans  &trans  &trans
+&kp LSHFT  &kp Z   &kp X   &kp C   &kp V      &trans      &trans  &trans     &trans  &trans  &trans  &trans
+&kp LCTRL  &trans  &trans  &trans  &kp SPACE  &trans      &trans  &kp ENTER                          &kp ESC
             >;
         };
     };
